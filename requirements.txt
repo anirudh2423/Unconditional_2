@@ -1,0 +1,9 @@
+diffusers
+matplotlib
+numpy
+pandas
+scipy
+tensorboard
+torch
+xarray
+zarr

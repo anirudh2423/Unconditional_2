@@ -1,0 +1,35 @@
+# Python/runtime caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Environments and local editor state
+.venv/
+venv/
+env/
+.env
+.vscode/
+
+# Large/generated training artifacts
+runs/*
+!runs/temp_anomaly_climatology_v1/
+!runs/temp_anomaly_climatology_v1/linear_temp_climatology_v1.npz
+
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.npy
+*.zarr/
+tb_logs/
+events.out.tfevents.*
+train.log
+queue.log
+plot_watcher*.log
+queue_launcher.out
+
+# OS noise
+.DS_Store
